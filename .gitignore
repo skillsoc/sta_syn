@@ -1,0 +1,10 @@
+# outputs written by "make all" / running the labs
+basicSTA/Labs_slow/results/
+basicSTA/Labs_slow/lab*/reports*/
+basicSTA/Labs_slow/lab*/timing_*.rpt
+basicSTA/Labs_slow/lab*/noise.rpt
+basicSTA/Labs_slow/lab*/*.log*
+basicSTA/Labs_slow/lab*/*.cmd*
+basicSTA/Labs_slow/lab*/tempus.*
+basicSTA/Labs_slow/lab*/.tempus*
+basicSTA/Labs_slow/lab*/timingReports/

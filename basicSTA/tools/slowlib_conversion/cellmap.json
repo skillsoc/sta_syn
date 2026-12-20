@@ -1,0 +1,991 @@
+{
+ "AND2_X1": {
+  "target": "AND2X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "AND2_X2": {
+  "target": "AND2X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "AND2_X4": {
+  "target": "AND2X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "AND3_X1": {
+  "target": "AND3X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "AND3_X2": {
+  "target": "AND3X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "AND3_X4": {
+  "target": "AND3X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "AND4_X1": {
+  "target": "AND4X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "AND4_X2": {
+  "target": "AND4X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "AND4_X4": {
+  "target": "AND4X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "AOI211_X1": {
+  "target": "AOI211X1",
+  "pins": {
+   "A": "B0",
+   "B": "C0",
+   "C1": "A0",
+   "C2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "AOI211_X2": {
+  "target": "AOI211X2",
+  "pins": {
+   "A": "B0",
+   "B": "C0",
+   "C1": "A0",
+   "C2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "AOI211_X4": {
+  "target": "AOI211X4",
+  "pins": {
+   "A": "B0",
+   "B": "C0",
+   "C1": "A0",
+   "C2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "AOI21_X1": {
+  "target": "AOI21X1",
+  "pins": {
+   "A": "B0",
+   "B1": "A0",
+   "B2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "AOI21_X2": {
+  "target": "AOI21X2",
+  "pins": {
+   "A": "B0",
+   "B1": "A0",
+   "B2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "AOI21_X4": {
+  "target": "AOI21X4",
+  "pins": {
+   "A": "B0",
+   "B1": "A0",
+   "B2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "AOI221_X1": {
+  "target": "AOI221X1",
+  "pins": {
+   "A": "C0",
+   "B1": "A0",
+   "B2": "A1",
+   "C1": "B0",
+   "C2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "AOI221_X2": {
+  "target": "AOI221X2",
+  "pins": {
+   "A": "C0",
+   "B1": "A0",
+   "B2": "A1",
+   "C1": "B0",
+   "C2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "AOI222_X1": {
+  "target": "AOI222X1",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "C1": "C0",
+   "C2": "C1",
+   "ZN": "Y"
+  }
+ },
+ "AOI222_X2": {
+  "target": "AOI222X2",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "C1": "C0",
+   "C2": "C1",
+   "ZN": "Y"
+  }
+ },
+ "AOI222_X4": {
+  "target": "AOI222X4",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "C1": "C0",
+   "C2": "C1",
+   "ZN": "Y"
+  }
+ },
+ "AOI22_X1": {
+  "target": "AOI22X1",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "AOI22_X2": {
+  "target": "AOI22X2",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "AOI22_X4": {
+  "target": "AOI22X4",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "BUF_X1": {
+  "target": "BUFX2",
+  "pins": {
+   "A": "A",
+   "Z": "Y"
+  }
+ },
+ "BUF_X16": {
+  "target": "BUFX16",
+  "pins": {
+   "A": "A",
+   "Z": "Y"
+  }
+ },
+ "BUF_X2": {
+  "target": "BUFX2",
+  "pins": {
+   "A": "A",
+   "Z": "Y"
+  }
+ },
+ "BUF_X32": {
+  "target": "BUFX20",
+  "pins": {
+   "A": "A",
+   "Z": "Y"
+  }
+ },
+ "BUF_X4": {
+  "target": "BUFX4",
+  "pins": {
+   "A": "A",
+   "Z": "Y"
+  }
+ },
+ "BUF_X8": {
+  "target": "BUFX8",
+  "pins": {
+   "A": "A",
+   "Z": "Y"
+  }
+ },
+ "CLKBUF_X1": {
+  "target": "CLKBUFX2",
+  "pins": {
+   "A": "A",
+   "Z": "Y"
+  }
+ },
+ "CLKBUF_X2": {
+  "target": "CLKBUFX2",
+  "pins": {
+   "A": "A",
+   "Z": "Y"
+  }
+ },
+ "CLKBUF_X3": {
+  "target": "CLKBUFX3",
+  "pins": {
+   "A": "A",
+   "Z": "Y"
+  }
+ },
+ "DFFR_X1": {
+  "target": "DFFRX1",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "RN": "RN",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "DFFR_X2": {
+  "target": "DFFRX2",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "RN": "RN",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "DFFS_X1": {
+  "target": "DFFSX1",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "SN": "SN",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "DFFS_X2": {
+  "target": "DFFSX4",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "SN": "SN",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "DFF_X1": {
+  "target": "DFFX1",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "DFF_X2": {
+  "target": "DFFX2",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "DLL_X1": {
+  "target": "TLATNX1",
+  "pins": {
+   "D": "D",
+   "GN": "GN",
+   "Q": "Q"
+  }
+ },
+ "FA_X1": {
+  "target": "ADDFX1",
+  "pins": {
+   "A": "A",
+   "B": "B",
+   "CI": "CI",
+   "CO": "CO",
+   "S": "S"
+  }
+ },
+ "FILLCELL_X1": {
+  "target": null,
+  "pins": {}
+ },
+ "FILLCELL_X16": {
+  "target": null,
+  "pins": {}
+ },
+ "FILLCELL_X2": {
+  "target": null,
+  "pins": {}
+ },
+ "FILLCELL_X32": {
+  "target": null,
+  "pins": {}
+ },
+ "FILLCELL_X4": {
+  "target": null,
+  "pins": {}
+ },
+ "FILLCELL_X8": {
+  "target": null,
+  "pins": {}
+ },
+ "HA_X1": {
+  "target": "ADDHX1",
+  "pins": {
+   "A": "A",
+   "B": "B",
+   "CO": "CO",
+   "S": "S"
+  }
+ },
+ "INV_X1": {
+  "target": "INVX1",
+  "pins": {
+   "A": "A",
+   "ZN": "Y"
+  }
+ },
+ "INV_X16": {
+  "target": "INVX16",
+  "pins": {
+   "A": "A",
+   "ZN": "Y"
+  }
+ },
+ "INV_X2": {
+  "target": "INVX2",
+  "pins": {
+   "A": "A",
+   "ZN": "Y"
+  }
+ },
+ "INV_X32": {
+  "target": "INVX20",
+  "pins": {
+   "A": "A",
+   "ZN": "Y"
+  }
+ },
+ "INV_X4": {
+  "target": "INVX4",
+  "pins": {
+   "A": "A",
+   "ZN": "Y"
+  }
+ },
+ "INV_X8": {
+  "target": "INVX8",
+  "pins": {
+   "A": "A",
+   "ZN": "Y"
+  }
+ },
+ "LOGIC0_X1": {
+  "target": "TIELO",
+  "pins": {
+   "Z": "Y"
+  }
+ },
+ "LOGIC1_X1": {
+  "target": "TIEHI",
+  "pins": {
+   "Z": "Y"
+  }
+ },
+ "MUX2_X1": {
+  "target": "MX2X1",
+  "pins": {
+   "A": "A",
+   "B": "B",
+   "S": "S0",
+   "Z": "Y"
+  }
+ },
+ "MUX2_X2": {
+  "target": "MX2X2",
+  "pins": {
+   "A": "A",
+   "B": "B",
+   "S": "S0",
+   "Z": "Y"
+  }
+ },
+ "NAND2_X1": {
+  "target": "NAND2X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "NAND2_X2": {
+  "target": "NAND2X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "NAND2_X4": {
+  "target": "NAND2X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "NAND3_X1": {
+  "target": "NAND3X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "NAND3_X2": {
+  "target": "NAND3X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "NAND3_X4": {
+  "target": "NAND3X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "NAND4_X1": {
+  "target": "NAND4X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "NAND4_X2": {
+  "target": "NAND4X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "NAND4_X4": {
+  "target": "NAND4X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "NOR2_X1": {
+  "target": "NOR2X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "NOR2_X2": {
+  "target": "NOR2X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "NOR2_X4": {
+  "target": "NOR2X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "NOR3_X1": {
+  "target": "NOR3X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "NOR3_X2": {
+  "target": "NOR3X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "NOR3_X4": {
+  "target": "NOR3X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "NOR4_X1": {
+  "target": "NOR4X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "NOR4_X2": {
+  "target": "NOR4X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "NOR4_X4": {
+  "target": "NOR4X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "OAI211_X1": {
+  "target": "OAI211X1",
+  "pins": {
+   "A": "B0",
+   "B": "C0",
+   "C1": "A0",
+   "C2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "OAI211_X2": {
+  "target": "OAI211X2",
+  "pins": {
+   "A": "B0",
+   "B": "C0",
+   "C1": "A0",
+   "C2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "OAI211_X4": {
+  "target": "OAI211X4",
+  "pins": {
+   "A": "B0",
+   "B": "C0",
+   "C1": "A0",
+   "C2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "OAI21_X1": {
+  "target": "OAI21X1",
+  "pins": {
+   "A": "B0",
+   "B1": "A0",
+   "B2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "OAI21_X2": {
+  "target": "OAI21X2",
+  "pins": {
+   "A": "B0",
+   "B1": "A0",
+   "B2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "OAI21_X4": {
+  "target": "OAI21X4",
+  "pins": {
+   "A": "B0",
+   "B1": "A0",
+   "B2": "A1",
+   "ZN": "Y"
+  }
+ },
+ "OAI221_X1": {
+  "target": "OAI221X1",
+  "pins": {
+   "A": "C0",
+   "B1": "A0",
+   "B2": "A1",
+   "C1": "B0",
+   "C2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "OAI221_X2": {
+  "target": "OAI221X2",
+  "pins": {
+   "A": "C0",
+   "B1": "A0",
+   "B2": "A1",
+   "C1": "B0",
+   "C2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "OAI221_X4": {
+  "target": "OAI221X4",
+  "pins": {
+   "A": "C0",
+   "B1": "A0",
+   "B2": "A1",
+   "C1": "B0",
+   "C2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "OAI222_X1": {
+  "target": "OAI222X1",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "C1": "C0",
+   "C2": "C1",
+   "ZN": "Y"
+  }
+ },
+ "OAI222_X2": {
+  "target": "OAI222X2",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "C1": "C0",
+   "C2": "C1",
+   "ZN": "Y"
+  }
+ },
+ "OAI22_X1": {
+  "target": "OAI22X1",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "OAI22_X2": {
+  "target": "OAI22X2",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "OAI22_X4": {
+  "target": "OAI22X4",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "B1": "B0",
+   "B2": "B1",
+   "ZN": "Y"
+  }
+ },
+ "OAI33_X1": {
+  "target": "OAI33X1",
+  "pins": {
+   "A1": "A0",
+   "A2": "A1",
+   "A3": "A2",
+   "B1": "B0",
+   "B2": "B1",
+   "B3": "B2",
+   "ZN": "Y"
+  }
+ },
+ "OR2_X1": {
+  "target": "OR2X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "OR2_X2": {
+  "target": "OR2X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "OR2_X4": {
+  "target": "OR2X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "ZN": "Y"
+  }
+ },
+ "OR3_X1": {
+  "target": "OR3X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "OR3_X2": {
+  "target": "OR3X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "OR3_X4": {
+  "target": "OR3X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "ZN": "Y"
+  }
+ },
+ "OR4_X1": {
+  "target": "OR4X1",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "OR4_X2": {
+  "target": "OR4X2",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "OR4_X4": {
+  "target": "OR4X4",
+  "pins": {
+   "A1": "A",
+   "A2": "B",
+   "A3": "C",
+   "A4": "D",
+   "ZN": "Y"
+  }
+ },
+ "SDFFRS_X1": {
+  "target": "SDFFSRX1",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "RN": "RN",
+   "SE": "SE",
+   "SI": "SI",
+   "SN": "SN",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "SDFFRS_X2": {
+  "target": "SDFFSRX2",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "RN": "RN",
+   "SE": "SE",
+   "SI": "SI",
+   "SN": "SN",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "SDFFR_X1": {
+  "target": "SDFFRX1",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "RN": "RN",
+   "SE": "SE",
+   "SI": "SI",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "SDFFR_X2": {
+  "target": "SDFFRX2",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "RN": "RN",
+   "SE": "SE",
+   "SI": "SI",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "SDFFS_X2": {
+  "target": "SDFFSX2",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "SE": "SE",
+   "SI": "SI",
+   "SN": "SN",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "SDFF_X1": {
+  "target": "SDFFX1",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "SE": "SE",
+   "SI": "SI",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "SDFF_X2": {
+  "target": "SDFFX2",
+  "pins": {
+   "CK": "CK",
+   "D": "D",
+   "SE": "SE",
+   "SI": "SI",
+   "Q": "Q",
+   "QN": "QN"
+  }
+ },
+ "TAPCELL_X1": {
+  "target": null,
+  "pins": {}
+ },
+ "XNOR2_X1": {
+  "target": "XNOR2X1",
+  "pins": {
+   "A": "A",
+   "B": "B",
+   "ZN": "Y"
+  }
+ },
+ "XNOR2_X2": {
+  "target": "XNOR2X2",
+  "pins": {
+   "A": "A",
+   "B": "B",
+   "ZN": "Y"
+  }
+ },
+ "XOR2_X1": {
+  "target": "XOR2X1",
+  "pins": {
+   "A": "A",
+   "B": "B",
+   "Z": "Y"
+  }
+ },
+ "XOR2_X2": {
+  "target": "XOR2X2",
+  "pins": {
+   "A": "A",
+   "B": "B",
+   "Z": "Y"
+  }
+ }
+}
