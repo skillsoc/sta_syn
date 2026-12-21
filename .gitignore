@@ -8,3 +8,6 @@ basicSTA/Labs_slow/lab*/*.cmd*
 basicSTA/Labs_slow/lab*/tempus.*
 basicSTA/Labs_slow/lab*/.tempus*
 basicSTA/Labs_slow/lab*/timingReports/
+
+# low-power synthesis labs: extracted archive and run outputs
+lowpower_synth/lp_labs/
