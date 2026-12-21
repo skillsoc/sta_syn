@@ -4,8 +4,8 @@ Fourteen hands-on STA labs (setup/hold, min/max, SPEF + SI, MMMC, AOCV/OCV/CPPR,
 
 ## Quick start
 ```
-git clone <REPO_URL>
-cd <repo>
+git clone https://github.com/skillsoc/sta_syn.git
+cd sta_syn
 source <your Cadence setup>      # so that "tempus" is on PATH
 make check                       # tools and input files present?
 make all                         # run every lab, then write the status sheet

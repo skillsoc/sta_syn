@@ -1,7 +1,7 @@
 ###############################################################################
 # basicSTA - run every Tempus lab on GPDK045 slow.lib and produce a status sheet
 #
-#   git clone <REPO_URL> && cd <repo>
+#   git clone https://github.com/skillsoc/sta_syn.git && cd sta_syn
 #   make all            # run all labs, then print/write the status sheet
 #   make lab9           # run one lab           make list    # show all runs
 #   make status         # rebuild the sheet     make clean   # remove all outputs

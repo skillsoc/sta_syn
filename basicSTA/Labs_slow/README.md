@@ -5,7 +5,7 @@ These are the basicSTA Tempus labs ported from the FreePDK45/Nangate library to 
 
 ## Layout
 ```
-<repo>/
+sta_syn/
 ├── Makefile, README.md          make all / status sheet
 └── basicSTA/
     ├── libs/slowlib/            slow.lib, slow_HVT.lib, slow_LVT.lib   (+ fast.lib when you add it)
